@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andaflaskofhotcoffee.github.io/ntg-ksbs/sitemap.xml
